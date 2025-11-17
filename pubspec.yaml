@@ -1,0 +1,77 @@
+name: clima_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  flutter_localized_locales: ">=2.0.0 <3.0.0"
+  
+  # UI
+  cupertino_icons: ^1.0.8
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+  flutter_svg: ^2.0.10+1
+  shimmer: ^3.0.0
+  
+  # State Management
+  flutter_riverpod: ^3.0.3
+  
+  # Network
+  http: ^1.6.0
+  dio: ^5.4.0
+  connectivity_plus: ^7.0.0
+  
+  # Local Storage (nos quedamos solo con esto)
+  shared_preferences: ^2.2.2
+  geolocator: ^13.0.1
+
+  
+  # Utils
+  equatable: ^2.0.5
+  logger: ^2.0.2
+  uuid: ^4.3.3
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+  # Si no vamos a generar nada, podemos dejar SOLO build_runner opcionalmente
+  build_runner: ^2.4.15
+
+  mocktail: ^1.0.4
+  mocktail_image_network: ^1.0.1
+  mockito: ^5.4.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  flavors:
+    dev:
+      android: true
+      ios: true
+      image_path: assets/icons/app_dev.png
+    prod:
+      android: true
+      ios: true
+      image_path: assets/icons/app_prod.png
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/translations/
+    - assets/images/
+    - assets/icons/
