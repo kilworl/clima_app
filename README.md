@@ -112,8 +112,5 @@
 - `flutter test`
 - `flutter test --coverage`
 
-**Solución de problemas**
-- Ubicación: si el emulador se queda esperando, usa el botón para enviar ubicación en “Extended controls” > “Location” y verifica permisos de la app.
-- 429 en API: espera unos minutos, usa otra API Key o confía en el cache TTL.
-- Mapa: si no carga, verifica la conectividad y que `coordinatesProvider` resolvió lat/lon (puedes ingresar manualmente `lat,lon`).
+
 
